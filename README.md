@@ -87,10 +87,10 @@ Informes técnicos y de experimentación en [`documentacion/`](documentacion/REA
 |---|---|
 | Scripts SQL organizados | Disponibles en `sql/` |
 | Notebook Databricks y CSV | Publicados |
-| Validaciones de consistencia | Script disponible, ejecución pendiente |
-| Captura de esquema estrella | Pendiente |
-| Capturas de ETL y dashboard final | Pendiente |
-| Medidas DAX y KPI del PBIX final | Pendiente |
+| Validaciones de consistencia | Script disponible |
+| Captura de esquema estrella | Completado |
+| Capturas de ETL y dashboard final | Completado |
+| Medidas DAX y KPI del PBIX final | Completado |
 
 ## Limitaciones
 
