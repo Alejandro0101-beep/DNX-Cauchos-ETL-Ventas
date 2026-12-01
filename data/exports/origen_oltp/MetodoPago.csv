@@ -1,0 +1,5 @@
+﻿id_metodo_pago,nombre_metodo,tipo_pago
+MTP-01,Efectivo,Contado
+MTP-02,Transferencia Bancaria,Bancario
+MTP-03,Yape / Plin,Digital
+MTP-04,Tarjeta de Crédito / Débito,Bancario

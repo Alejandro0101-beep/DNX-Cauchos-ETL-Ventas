@@ -1,0 +1,61 @@
+﻿id_vendedor,dni,nombre_vendedor,apellido,usuario,cargo
+VEN-00001,41234561,Carlos,Gomez Silva,cgomez1,Ejecutivo de Ventas Senior
+VEN-00002,42345672,Mariana,Reyes Barreto,mreyes2,Asesor Comercial Mayorista
+VEN-00003,43456783,Jorge,Paredes Davila,jparedes3,Atencion al Cliente y Ventas
+VEN-00004,44567894,Rosa,Medina Cruz,rmedina4,Ejecutivo de Cuentas Clave
+VEN-00005,45678905,Alejandro,Castro Rojas,acastro5,Asesor Comercial
+VEN-00006,46789016,Claudia,Villanueva Quispe,cvillanueva6,Ejecutivo de Ventas Senior
+VEN-00007,47890127,Diego,Navarro Mendoza,dnavarro7,Asesor Comercial Mayorista
+VEN-00008,48901238,Patricia,Sanchez Vega,psanchez8,Atencion al Cliente y Ventas
+VEN-00009,49012349,Fernando,Ortega Soto,fortega9,Ejecutivo de Cuentas Clave
+VEN-00010,40123450,Gabriela,Chavez Campos,gchavez10,Asesor Comercial
+VEN-00011,41345671,Ricardo,Flores Aguirre,rflores11,Ejecutivo de Ventas Senior
+VEN-00012,42456782,Vanessa,Herrera Bravo,vherrera12,Asesor Comercial Mayorista
+VEN-00013,43567893,Valeria,Salazar Palacios,vsalazar13,Atencion al Cliente y Ventas
+VEN-00014,44678904,Andrea,Morales Gamboa,amorales14,Ejecutivo de Cuentas Clave
+VEN-00015,45789015,Manuel,Vento Lara,mvento15,Asesor Comercial
+VEN-00016,46890126,Hugo,Farfan Luna,hfarfan16,Ejecutivo de Ventas Senior
+VEN-00017,47901237,Cesar,Huaman Rivas,chuaman17,Asesor Comercial Mayorista
+VEN-00018,48012348,Lucia,Paz Guerra,lpaz18,Atencion al Cliente y Ventas
+VEN-00019,49123459,Oscar,Torres Aliaga,otorres19,Ejecutivo de Cuentas Clave
+VEN-00020,40234560,Camila,Ramos Rios,cramos20,Asesor Comercial
+VEN-00021,41456781,Luis,Garcia Tello,lgarcia21,Ejecutivo de Ventas Senior
+VEN-00022,42567892,Diana,Quispe Solis,dquispe22,Asesor Comercial Mayorista
+VEN-00023,43678903,Miguel,Martinez Cardenas,mmartinez23,Atencion al Cliente y Ventas
+VEN-00024,44789014,Silvia,Valdivia Cordova,svaldivia24,Ejecutivo de Cuentas Clave
+VEN-00025,45890125,Jose,Rojas Alarcon,jrojas25,Asesor Comercial
+VEN-00026,46901236,Beatriz,Espinoza Benitez,bespinoza26,Ejecutivo de Ventas Senior
+VEN-00027,47012347,Juan,Castillo Pinedo,jcastillo27,Asesor Comercial Mayorista
+VEN-00028,48123458,Elena,Delgado Vargas,edelgado28,Atencion al Cliente y Ventas
+VEN-00029,49234569,Pedro,Acosta Lopez,pacosta29,Ejecutivo de Cuentas Clave
+VEN-00030,40345670,Gloria,Cabrera Perez,gcabrera30,Asesor Comercial
+VEN-00031,41567891,Raul,Miranda Diaz,rmiranda31,Ejecutivo de Ventas Senior
+VEN-00032,42678902,Miriam,Leon Ramirez,mleon32,Asesor Comercial Mayorista
+VEN-00033,43789013,Hector,Fuentes Rivera,hfuentes33,Atencion al Cliente y Ventas
+VEN-00034,44890124,Carmen,Mejia Guzman,cmejia34,Ejecutivo de Cuentas Clave
+VEN-00035,45901235,Victor,Pacheco Ortiz,vpacheco35,Asesor Comercial
+VEN-00036,46012346,Natalia,Tapia Gutierrez,ntapia36,Ejecutivo de Ventas Senior
+VEN-00037,47123457,Marco,Sosa Jimenez,msosa37,Asesor Comercial Mayorista
+VEN-00038,48234568,Lorena,Zamora Moreno,lzamora38,Atencion al Cliente y Ventas
+VEN-00039,49345679,Eduardo,Arce Romero,earce39,Ejecutivo de Cuentas Clave
+VEN-00040,40456780,Veronica,Contreras Aguilar,vcontreras40,Asesor Comercial
+VEN-00041,41678901,Carlos,Mendez Silva,cmendez41,Ejecutivo de Ventas Senior
+VEN-00042,42789012,Rosa,Guerrero Barreto,rguerrero42,Asesor Comercial Mayorista
+VEN-00043,43890123,Diego,Soto Davila,dsoto43,Atencion al Cliente y Ventas
+VEN-00044,44901234,Patricia,Campos Cruz,pcampos44,Ejecutivo de Cuentas Clave
+VEN-00045,45012345,Fernando,Vega Rojas,fvega45,Asesor Comercial
+VEN-00046,46123456,Gabriela,Ramos Quispe,gramos46,Ejecutivo de Ventas Senior
+VEN-00047,47234567,Ricardo,Silva Mendoza,rsilva47,Asesor Comercial Mayorista
+VEN-00048,48345678,Vanessa,Rios Vega,vrios48,Atencion al Cliente y Ventas
+VEN-00049,49456789,Valeria,Luna Soto,vluna49,Ejecutivo de Cuentas Clave
+VEN-00050,40567890,Andrea,Rivas Campos,arivas50,Asesor Comercial
+VEN-00051,41789011,Manuel,Guerra Aguirre,mguerra51,Ejecutivo de Ventas Senior
+VEN-00052,42890122,Hugo,Aliaga Bravo,haliaga52,Asesor Comercial Mayorista
+VEN-00053,43901233,Cesar,Tello Palacios,ctello53,Atencion al Cliente y Ventas
+VEN-00054,44012344,Lucia,Solis Gamboa,lsolis54,Ejecutivo de Cuentas Clave
+VEN-00055,45123455,Oscar,Cardenas Lara,ocardenas55,Asesor Comercial
+VEN-00056,46234566,Camila,Cordova Luna,ccordova56,Ejecutivo de Ventas Senior
+VEN-00057,47345677,Luis,Alarcon Rivas,lalarcon57,Asesor Comercial Mayorista
+VEN-00058,48456788,Diana,Benitez Guerra,dbenitez58,Atencion al Cliente y Ventas
+VEN-00059,49567899,Miguel,Pinedo Aliaga,mpinedo59,Ejecutivo de Cuentas Clave
+VEN-00060,40678900,Silvia,Vargas Rios,svargas60,Asesor Comercial

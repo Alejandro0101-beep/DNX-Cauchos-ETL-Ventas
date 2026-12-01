@@ -1,0 +1,61 @@
+﻿id_producto,nombre_producto,tipo_suela,talla,stock,precio,costo_fabricacion,categoria,material
+PRO-00001,Suela Runner Pro Air,Suela de PU,37,500,22.00,11.50,Deportivo,PU
+PRO-00002,Suela Runner Pro Air,Suela de PU,38,500,23.00,12.00,Deportivo,PU
+PRO-00003,Suela Runner Pro Air,Suela de PU,39,500,24.00,12.50,Deportivo,PU
+PRO-00004,Suela Runner Pro Air,Suela de PU,40,500,25.00,13.00,Deportivo,PU
+PRO-00005,Suela Runner Pro Air,Suela de PU,41,500,26.00,13.50,Deportivo,PU
+PRO-00006,Suela Runner Pro Air,Suela de PU,42,500,27.00,14.00,Deportivo,PU
+PRO-00007,Suela Vulcano Extrema Heavy,Suela de Nitrilo,37,400,44.00,24.00,Seguridad,Caucho Nitrilo
+PRO-00008,Suela Vulcano Extrema Heavy,Suela de Nitrilo,38,400,46.00,25.00,Seguridad,Caucho Nitrilo
+PRO-00009,Suela Vulcano Extrema Heavy,Suela de Nitrilo,39,400,48.00,26.00,Seguridad,Caucho Nitrilo
+PRO-00010,Suela Vulcano Extrema Heavy,Suela de Nitrilo,40,400,50.00,27.00,Seguridad,Caucho Nitrilo
+PRO-00011,Suela Vulcano Extrema Heavy,Suela de Nitrilo,41,400,52.00,28.50,Seguridad,Caucho Nitrilo
+PRO-00012,Suela Vulcano Extrema Heavy,Suela de Nitrilo,42,400,55.00,30.00,Seguridad,Caucho Nitrilo
+PRO-00013,Suela City Walk Flex,Suela de TPU,37,600,20.00,10.00,Casual,Caucho Natural
+PRO-00014,Suela City Walk Flex,Suela de TPU,38,600,21.00,10.50,Casual,Caucho Natural
+PRO-00015,Suela City Walk Flex,Suela de TPU,39,600,22.00,11.00,Casual,Caucho Natural
+PRO-00016,Suela City Walk Flex,Suela de TPU,40,600,23.00,11.50,Casual,Caucho Natural
+PRO-00017,Suela City Walk Flex,Suela de TPU,41,600,24.00,12.00,Casual,Caucho Natural
+PRO-00018,Suela City Walk Flex,Suela de TPU,42,600,25.00,12.50,Casual,Caucho Natural
+PRO-00019,Suela Oxford Classic Dress,Suela de PVC,37,550,16.00,8.00,Formal,Suela de PVC
+PRO-00020,Suela Oxford Classic Dress,Suela de PVC,38,550,17.00,8.50,Formal,Suela de PVC
+PRO-00021,Suela Oxford Classic Dress,Suela de PVC,39,550,18.00,9.00,Formal,Suela de PVC
+PRO-00022,Suela Oxford Classic Dress,Suela de PVC,40,550,19.00,9.50,Formal,Suela de PVC
+PRO-00023,Suela Oxford Classic Dress,Suela de PVC,41,550,20.00,10.00,Formal,Suela de PVC
+PRO-00024,Suela Oxford Classic Dress,Suela de PVC,42,550,21.00,10.50,Formal,Suela de PVC
+PRO-00025,Suela Max Armor Dieléctrica,PU doble densidad,37,350,48.00,26.00,Seguridad,PU doble densidad
+PRO-00026,Suela Max Armor Dieléctrica,PU doble densidad,38,350,50.00,27.00,Seguridad,PU doble densidad
+PRO-00027,Suela Max Armor Dieléctrica,PU doble densidad,39,350,52.00,28.00,Seguridad,PU doble densidad
+PRO-00028,Suela Max Armor Dieléctrica,PU doble densidad,40,350,55.00,29.50,Seguridad,PU doble densidad
+PRO-00029,Suela Max Armor Dieléctrica,PU doble densidad,41,350,58.00,31.00,Seguridad,PU doble densidad
+PRO-00030,Suela Max Armor Dieléctrica,PU doble densidad,42,350,60.00,32.50,Seguridad,PU doble densidad
+PRO-00031,Suela Skate Grip Street,Suela de Goma,37,450,25.00,13.00,Urbano,Caucho Natural
+PRO-00032,Suela Skate Grip Street,Suela de Goma,38,450,26.00,13.50,Urbano,Caucho Natural
+PRO-00033,Suela Skate Grip Street,Suela de Goma,39,450,27.00,14.00,Urbano,Caucho Natural
+PRO-00034,Suela Skate Grip Street,Suela de Goma,40,450,28.00,14.50,Urbano,Caucho Natural
+PRO-00035,Suela Skate Grip Street,Suela de Goma,41,450,29.00,15.00,Urbano,Caucho Natural
+PRO-00036,Suela Skate Grip Street,Suela de Goma,42,450,30.00,15.50,Urbano,Caucho Natural
+PRO-00037,Suela Trekking Master 4x4,Suela de Goma,37,400,38.00,20.00,Industrial,Caucho Natural
+PRO-00038,Suela Trekking Master 4x4,Suela de Goma,38,400,40.00,21.00,Industrial,Caucho Natural
+PRO-00039,Suela Trekking Master 4x4,Suela de Goma,39,400,42.00,22.00,Industrial,Caucho Natural
+PRO-00040,Suela Trekking Master 4x4,Suela de Goma,40,400,44.00,23.00,Industrial,Caucho Natural
+PRO-00041,Suela Trekking Master 4x4,Suela de Goma,41,400,46.00,24.50,Industrial,Caucho Natural
+PRO-00042,Suela Trekking Master 4x4,Suela de Goma,42,400,49.00,26.00,Industrial,Caucho Natural
+PRO-00043,Suela Mocasín Confort Soft,Suela de PU,37,500,19.00,9.50,Casual,PU
+PRO-00044,Suela Mocasín Confort Soft,Suela de PU,38,500,20.00,10.00,Casual,PU
+PRO-00045,Suela Mocasín Confort Soft,Suela de PU,39,500,21.00,10.50,Casual,PU
+PRO-00046,Suela Mocasín Confort Soft,Suela de PU,40,500,22.00,11.00,Casual,PU
+PRO-00047,Suela Mocasín Confort Soft,Suela de PU,41,500,23.00,11.50,Casual,PU
+PRO-00048,Suela Mocasín Confort Soft,Suela de PU,42,500,24.00,12.00,Casual,PU
+PRO-00049,Suela Botín Minero Titan,Suela de Nitrilo,37,300,54.00,28.00,Seguridad,Caucho Nitrilo
+PRO-00050,Suela Botín Minero Titan,Suela de Nitrilo,38,300,56.00,29.00,Seguridad,Caucho Nitrilo
+PRO-00051,Suela Botín Minero Titan,Suela de Nitrilo,39,300,58.00,30.50,Seguridad,Caucho Nitrilo
+PRO-00052,Suela Botín Minero Titan,Suela de Nitrilo,40,300,61.00,32.00,Seguridad,Caucho Nitrilo
+PRO-00053,Suela Botín Minero Titan,Suela de Nitrilo,41,300,64.00,33.50,Seguridad,Caucho Nitrilo
+PRO-00054,Suela Botín Minero Titan,Suela de Nitrilo,42,300,67.00,35.00,Seguridad,Caucho Nitrilo
+PRO-00055,Suela Urban Retro Sneaker,Suela de TPU,37,500,24.00,12.00,Urbano,Caucho Natural
+PRO-00056,Suela Urban Retro Sneaker,Suela de TPU,38,500,25.00,12.50,Urbano,Caucho Natural
+PRO-00057,Suela Urban Retro Sneaker,Suela de TPU,39,500,26.00,13.00,Urbano,Caucho Natural
+PRO-00058,Suela Urban Retro Sneaker,Suela de TPU,40,500,27.00,13.50,Urbano,Caucho Natural
+PRO-00059,Suela Urban Retro Sneaker,Suela de TPU,41,500,28.00,14.00,Urbano,Caucho Natural
+PRO-00060,Suela Urban Retro Sneaker,Suela de TPU,42,500,29.00,14.50,Urbano,Caucho Natural
